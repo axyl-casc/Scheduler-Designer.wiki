@@ -44,14 +44,11 @@ Our coding standards are aligned with the [Linux Kernel Coding Style](https://ww
 
 ## Error Reporting
 
-All errors in our project will be reported using the `console.log` function to ensure consistency and clarity. Each error message must follow the format:
+All errors in our project will be reported using the `showToast` function to ensure consistency and clarity. Each error message must follow the format:
 
-```
-[file where error occurred]: [description of error]
-```
 
 ### Example Usage
 
 ```js
-console.log("simulation.js: command not found in PATH");
+console.log("No scheduler selected");
 ```
