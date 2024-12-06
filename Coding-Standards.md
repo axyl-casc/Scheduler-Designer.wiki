@@ -33,7 +33,8 @@ Our team has agreed upon specific coding standards to maintain code consistency,
    - Inline comments are encouraged where the logic is non-obvious, using `//`.
 
 6. **Naming Conventions**:
-   - **Variables and functions**: Use **snake_case** for names, e.g., `process_command()`.
+   - **Variables**: Use **snake_case** for names, e.g., `is_running`.
+   - **Functions**: Use **camelCase** for functions, e.g., `setScheduler()`.
    - **Constants**: Use **ALL_CAPS_WITH_UNDERSCORES**.
 
 ### Reference  
